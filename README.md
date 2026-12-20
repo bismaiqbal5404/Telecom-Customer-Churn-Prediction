@@ -103,4 +103,9 @@ pip install -r requirements.txt
 ## Author
 **Syeda Bisma Iqbal**  
 BS Computer Science – Semester 06  
-Introduction to Data Science (CSC-487), Fall 2026
+
+## Contributer
+**Mahnoor Zahra**
+BS Computer Science – Semester 06  
+
+Course: Introduction to Data Science (CSC-487), Fall 2026
